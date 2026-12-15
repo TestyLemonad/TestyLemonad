@@ -22,7 +22,7 @@
 | [**AltarBorder**](https://github.com/TestyLemonad/AltarBorder) | Плагин для Paper: бросайте ресурсы в алтарь, чтобы расширять границу мира. | Java · Paper |
 | [**Meteor**](https://github.com/TestyLemonad/meteor) | Метеориты, кратеры и эффекты для серверов Paper. | Java · Paper |
 | [**rusty-snowball**](https://github.com/TestyLemonad/rusty-snowball) | Автономный бот для ИИ-арены Snow Geek-Battle: выбирает цели и рассчитывает траектории. | Rust · MCP |
-| [**GGgram**](https://github.com/TestyLemonad/GGgram) | Эксперимент с приватным мессенджером. | HTML · Firebase |
+| [**GGgram**](https://github.com/TestyLemonad/GGgram) | Эксперимент с ~~приватным~~ мессенджером (заброшен и заархивирован). | HTML · Firebase |
 
 ## 🧪 Ещё в коллекции
 
