@@ -17,7 +17,7 @@
 
 | Проект | Что внутри | Технологии |
 |:---|:---|:---|
-| [**Beacon**](https://github.com/TestyLemonad/Beacon) | Мессенджер с чатами, каналами, звонками и многим другим. Регистрация — по приглашениям. | JavaScript · Firebase · Rust |
+| [**Beacon**](https://github.com/TestyLemonad/Beacon) | Мессенджер с чатами, каналами, звонками и многим другим. Регистрация закрыта. | JavaScript · Firebase · Rust |
 | [**testylemonad.ru**](https://github.com/TestyLemonad/TestyLemonad.github.io) | Личный сайт с веб-приложениями, играми и экспериментами. | HTML · CSS · JavaScript |
 | [**AltarBorder**](https://github.com/TestyLemonad/AltarBorder) | Плагин для Paper: бросайте ресурсы в алтарь, чтобы расширять границу мира. | Java · Paper |
 | [**Meteor**](https://github.com/TestyLemonad/meteor) | Метеориты, кратеры и эффекты для серверов Paper. | Java · Paper |
